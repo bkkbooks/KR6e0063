@@ -1,0 +1,179 @@
+canonical_identifier: bkk:krp/KR6e0063/v1
+canonical_location: https://kanripo.org/bkk/KR6e0063/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 十地經論義記
+  identifiers:
+    alt_id:
+    - X45n0753
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X45/X45n0753.xml
+    old_id: X45n0753
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0063_000.yaml, hash: 'sha256:3a5a50a88271d5bbd1add2ba5d04246cc899ec1cfd197ddac90f8ce1f5f7991a'}
+  - {seq: 2, filename: KR6e0063_002.yaml, hash: 'sha256:47ed8c28d1a2b74a2dea84e24a345962618a3867b91b2acf081b6244417bdae4'}
+  - {seq: 3, filename: KR6e0063_003.yaml, hash: 'sha256:3b90fadc3684761be67739757f1fda09a96878e7c2664fdd5c97cfb351c6c8eb'}
+  - {seq: 4, filename: KR6e0063_004.yaml, hash: 'sha256:f44290d4795e3d42861f0ebfd430147681979895499c9ace200238d226a59a6f'}
+  - {seq: 5, filename: KR6e0063_005.yaml, hash: 'sha256:d2626b76539a2291ee0c7b4095d388708a21d549156129ef961858b17a0f1299'}
+  - {seq: 6, filename: KR6e0063_006.yaml, hash: 'sha256:1666b4d888c60f657bcf4b501db45e2a958e20a6ba114f2d572a57790d92b21e'}
+  - {seq: 7, filename: KR6e0063_007.yaml, hash: 'sha256:49e3167a45efef77150856f49b25843a38afcc1b2f18daf3f02d8fdd06ab7868'}
+  - {seq: 8, filename: KR6e0063_008.yaml, hash: 'sha256:829f939f7d8db60181834583f3e4dd530c577fb1b9be60ffa374962b5df96854'}
+  - {seq: 9, filename: KR6e0063_009.yaml, hash: 'sha256:973318ec85d7c0ba2799bfce36d96d8138e13964b8ab6eea28b39f9a2ac3cbcf'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0063_000.markers.yaml, hash: 'sha256:44dcc79223af71b5e515a582c1126c90d1ca4ffc3c3ca4e8ce4b90e2cc52810b'}
+  - {seq: 2, role: markers, filename: assets/KR6e0063_002.markers.yaml, hash: 'sha256:2a781744080735c7318fc6ba3955cfce1ad1eeabf4bd6f705f903fe236bed357'}
+  - {seq: 3, role: markers, filename: assets/KR6e0063_003.markers.yaml, hash: 'sha256:224ecd2223485d8f6dbca6abf40c8a2b9c8f66a255439bb74cb8a8df49f63cf4'}
+  - {seq: 4, role: markers, filename: assets/KR6e0063_004.markers.yaml, hash: 'sha256:fed074fb4a092a1593586b4d565a0669d665589e092a1bb8aff120c83ec011c8'}
+  - {seq: 5, role: markers, filename: assets/KR6e0063_005.markers.yaml, hash: 'sha256:d73a8b4550a6c94091e6155d42a72fbdbde14332592d8669dc57562e1d76ef5a'}
+  - {seq: 6, role: markers, filename: assets/KR6e0063_006.markers.yaml, hash: 'sha256:91f5cc334504e1e5f5a80adcba73f68853e0b723abf65665621ed95832e3394e'}
+  - {seq: 7, role: markers, filename: assets/KR6e0063_007.markers.yaml, hash: 'sha256:73a8156209627d96a0f39f7ba0c379943b3062934ee1447a0a27a6f59ed68c9a'}
+  - {seq: 8, role: markers, filename: assets/KR6e0063_008.markers.yaml, hash: 'sha256:9440556f91e2506d7b73e79600e70b589471296f0f970222d508b2d335c2ee8f'}
+  - {seq: 9, role: markers, filename: assets/KR6e0063_009.markers.yaml, hash: 'sha256:3a8d24541d513909fbe6ea0bcb761a1270756b8e86b168b7f881f6b828f9177c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6e0063_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 753-A 刻十地義記序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6e0063_X_000-mulu-2
+    span:
+    - front
+    - 282
+    - 282
+  label: 題言六則
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6e0063_X_000-mulu-3
+    span:
+    - front
+    - 478
+    - 478
+  label: 目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6e0063_X_000-mulu-4
+    span:
+    - front
+    - 660
+    - 660
+  label: 十地義記
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6e0063_X_1a-juan-start
+    span:
+    - body
+    - 0
+    - 23261
+  label: '十地義記卷第一本
+
+    此卷盡本分竟'
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6e0063_X_1b-juan-start
+    span:
+    - body
+    - 0
+    - 21355
+  label: 十地義記卷第一末
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6e0063_X_1b-mulu-1
+    span:
+    - body
+    - 21355
+    - 21355
+  label: 第二本
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6e0063_X_2a-juan-start
+    span:
+    - body
+    - 0
+    - 22193
+  label: 十地義記卷第二本此卷盡以何因
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6e0063_X_2b-juan-start
+    span:
+    - body
+    - 0
+    - 22372
+  label: 十地義記卷第二末
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6e0063_X_3a-juan-start
+    span:
+    - body
+    - 0
+    - 21966
+  label: 十地義記卷第三本此卷盡二地中離邪婬戒
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6e0063_X_3b-juan-start
+    span:
+    - body
+    - 0
+    - 24075
+  label: 十地義記卷第三末
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6e0063_X_4a-juan-start
+    span:
+    - body
+    - 0
+    - 23162
+  label: 十地義記卷第四本此卷盡四地竟
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6e0063_X_4b-juan-start
+    span:
+    - body
+    - 0
+    - 21583
+  label: 十地義記卷第四末
+  type: juan
+  level: 1
+hash: sha256:a6146052f0a4a4d1f1d7bc9f7b552800b22fa5b542b5a0c4a61445ffbf306920
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
