@@ -9,7 +9,7 @@ body:
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 十地義記卷第一末, id: KR6e0063_X_1b-juan-start, juan_n: 1b, jhead: 十地義記卷第一末}
   - {type: 'cbeta:juan-end', offset: 21355, content: 十地義記卷第一末, id: KR6e0063_X_1b-juan-end, juan_n: 1b, jhead: 十地義記卷第一末}
-  - {type: 卷, offset: 21355, content: 第二本, id: KR6e0063_X_1b-mulu-1, 'n': 2a}
+  - {type: 'cbeta:mulu', offset: 21355, content: 第二本, id: KR6e0063_X_1b-mulu-1, 'n': 2a, mulu_type: 卷}
 metadata:
   title: 十地經論義記
   edition:
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X45/X45n0753.xml
     old_id: X45n0753
-hash: sha256:2f4c3d3f79c618b00e74a5c3d19cc509cd7bff6f885c7616d92d6422e820cb7b
+hash: sha256:3caba0c79f131fc093d400af7f576bd44d43f6db3ea48d52b0baf698492aa53a
